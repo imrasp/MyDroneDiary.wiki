@@ -1,4 +1,8 @@
-`git clone https://github.com/PX4/Firmware.git` or `git clone -b stable https://github.com/PX4/Firmware.git`
+`git clone https://github.com/PX4/Firmware.git` 
+
+or `git clone -b stable https://github.com/PX4/Firmware.git`
+
+or `git clone -b v1.6.5 https://github.com/PX4/Firmware.git`
 
 cd Firmware
 
